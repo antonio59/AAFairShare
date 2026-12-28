@@ -46,6 +46,7 @@ Generated from commit messages by git-cliff. Releases are not tagged, so every c
 
 ### Bug Fixes
 
+- **deps**: Patch auth, convex, vite, router, and transitive advisories (#59)
 - **deps**: Clear all pnpm audit advisories (vite, zod, undici, fast-uri, minimatch, fallow) (#53)
 - Keep the due day across short months and London dates (#46)
 - Settle from integer pence and redesign the email (#45)
